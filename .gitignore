@@ -149,3 +149,9 @@ tempCodeRunnerFile.py
 #
 # custom files
 #
+
+#
+# build output
+#
+*.so
+*.o

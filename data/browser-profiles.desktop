@@ -1,0 +1,9 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Name=Browser Profiles
+Comment=Start Firefox- and Chromium-based browsers with separate profiles
+Icon=xfce4-browser-profiles
+X-XFCE-Module=browser-profiles
+X-XFCE-Internal=false
+X-XFCE-Unique=false
+X-XFCE-API=2.0
